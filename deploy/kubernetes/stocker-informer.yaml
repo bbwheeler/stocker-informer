@@ -21,7 +21,7 @@ data:
   S3_BUCKET: stocker
   GOTOSOCIAL_INSTANCE: https://wheeli.social
   GOTOSOCIAL_USER: bot
-  GOTOSOCIAL_AUDIENCE: local
+  GOTOSOCIAL_AUDIENCE: global
   OLLAMA_ENABLED: "true"
   OLLAMA_BASE_URL: http://192.168.1.71:11434
   OLLAMA_MODEL: qwen3.6:35b
