@@ -11,7 +11,7 @@ metadata:
 data:
   RABBITMQ_INPUT_EXCHANGE: stocker
   RABBITMQ_INPUT_EXCHANGE_TYPE: topic
-  RABBITMQ_INPUT_ROUTING_KEY: stock.gems.v1.#
+  RABBITMQ_INPUT_ROUTING_KEY: stock.gems.v1.score.daily
   RABBITMQ_QUEUE: stock.gems.v1.informer
   RABBITMQ_PREFETCH: "1"
   RABBITMQ_CONNECT_TIMEOUT_SECONDS: "10"
